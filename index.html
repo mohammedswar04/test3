@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة الأناقة للملابس | Elegance Clothing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+    <!-- Header Section -->
+    <!-- الجزء الخاص بالهيدر بعد التعديل -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+             <span data-i18n="logo_part1">الأناقة</span> <span class="gold" data-i18n="logo_part2">للملابس</span>
+            </div>
+        
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <ul class="nav-links" id="nav-list">
+                <li><a href="#home" data-i18n="nav_home">الرئيسية</a></li>
+                <li><a href="#services" data-i18n="nav_services">أقسامنا</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">تواصل معنا</a></li>
+            </ul>
+
+            <div class="header-controls">
+                <button id="dark-mode-toggle" class="control-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <div class="lang-switch">
+                    <span class="lang-label">EN</span>
+                    <label class="switch">
+                        <input type="checkbox" id="lang-toggle" checked>
+                        <span class="slider round"></span>
+                    </label>
+                    <span class="lang-label">AR</span>
+                </div>
+
+                <!-- الزر الجديد المرتبط بالواتساب -->
+                <a href="https://wa.me/966500000000" target="_blank" class="creative-btn hide-on-mobile" style="text-decoration: none;">
+                    <span data-i18n="btn_contact_header">تواصل معنا</span>
+                    <div class="dot"></div>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 id="typing-text"></h1>
+            <p class="hero-subtext" data-i18n="hero_subtext">جودة لا تضاهى.. راحة تدوم طويلاً لكل أفراد العائلة</p>
+        </div>
+        <div class="hero-image-container">
+            <div class="image-wrapper">
+                <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=800&q=80" alt="Clothing" class="floating-img">
+                <div class="img-border"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="section-title" data-i18n="services_title">خدماتنا المتميزة</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="card-icon"><i class="fas fa-user-tie"></i></div>
+                <h3 data-i18n="cat_men">ملابس رجالية</h3>
+                <p data-i18n="desc_men">تشكيلة راقية من الملابس الكاجوال والرسمية.</p>
+                <div class="card-hover-bg"></div>
+            </div>
+            <div class="service-card">
+                <div class="card-icon"><i class="fas fa-female"></i></div>
+                <h3 data-i18n="cat_women">ملابس نسائية</h3>
+                <p data-i18n="desc_women">أحدث صيحات الموضة العصرية بتصاميم مذهلة.</p>
+                <div class="card-hover-bg"></div>
+            </div>
+            <div class="service-card">
+                <div class="card-icon"><i class="fas fa-child"></i></div>
+                <h3 data-i18n="cat_kids">ملابس أطفال</h3>
+                <p data-i18n="desc_kids">ملابس مبهجة وآمنة على بشرة أطفالكم.</p>
+                <div class="card-hover-bg"></div>
+            </div>
+            <div class="service-card">
+                <div class="card-icon"><i class="fas fa-tshirt"></i></div>
+                <h3 data-i18n="cat_under">ملابس داخلية</h3>
+                <p data-i18n="desc_under">قطنيات عالية الجودة تمنحك الراحة القصوى.</p>
+                <div class="card-hover-bg"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact_title">تواصل معنا</h2>
+            <p class="contact-desc" data-i18n="contact_desc">نحن هنا للإجابة على استفساراتكم، تواصلوا معنا عبر القنوات التالية</p>
+        
+            <div class="contact-grid">
+                <!-- WhatsApp Card -->
+                <a href="https://wa.me/966500000000" target="_blank" class="contact-card whatsapp-card">
+                    <div class="contact-icon-wrap">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h3 data-i18n="whatsapp_label">واتساب</h3>
+                        <p dir="ltr">+966 50 000 0000</p>
+                    </div>
+                    <div class="contact-arrow">
+                        <i class="fas fa-chevron-left" id="arrow-icon"></i>
+                    </div>
+                </a>
+
+                <!-- Email Card -->
+                <a href="mailto:info@rehabaljazeera.com" class="contact-card email-card">
+                    <div class="contact-icon-wrap">
+                        <i class="far fa-envelope"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h3 data-i18n="email_label">البريد الإلكتروني</h3>
+                        <p>info@rehabaljazeera.com</p>
+                    </div>
+                    <div class="contact-arrow">
+                        <i class="fas fa-chevron-left" id="arrow-icon-email"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="footer-content">
+            <h2 class="footer-logo" id="footer-typing"></h2>
+            <div class="social-container">
+                <div class="social-card"><i class="fab fa-instagram"></i></div>
+                <div class="social-card"><i class="fab fa-twitter"></i></div>
+                <div class="social-card"><i class="fab fa-facebook-f"></i></div>
+            </div>
+            <p class="copyright" data-i18n="copy">© 2024 جميع الحقوق محفوظة لشركة رحاب الجزيرة</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

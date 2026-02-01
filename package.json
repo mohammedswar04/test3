@@ -1,0 +1,25 @@
+{
+  "name": "elegance-clothing",
+  "version": "1.0.0",
+  "description": "Elegance Clothing Company Website with Cloudflare Pages and D1",
+  "main": "index.html",
+  "scripts": {
+    "dev": "wrangler pages dev . --d1 DB=elegance-clothing-db",
+    "deploy": "wrangler pages deploy .",
+    "db:init": "wrangler d1 execute elegance-clothing-db --file=schema.sql",
+    "db:migrate": "wrangler d1 migrations apply elegance-clothing-db --remote"
+  },
+  "keywords": [
+    "clothing",
+    "ecommerce",
+    "cloudflare",
+    "pages",
+    "d1",
+    "serverless"
+  ],
+  "author": "Elegance Clothing",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
